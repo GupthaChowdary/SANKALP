@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANKALP 2K26 | Mechanical Engineering</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0d1117; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        /* Matching the glow and card style from your screenshot */
+        .event-card {
+            background: rgba(23, 27, 33, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+        
+        .event-card:hover {
+            border-color: #3b82f6; /* Blue glow for Mechanical */
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+        }
+
+        .nav-link:hover { color: #3b82f6; border-bottom: 2px solid #3b82f6; }
+        
+        /* Top Header Style */
+        .college-header {
+            background-color: #000000;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #333;
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <div class="college-header">
+        <h2 class="text-sm md:text-base font-bold tracking-widest uppercase">
+            RAJEEV GANDHI MEMORIAL COLLEGE OF ENGINEERING AND TECHNOLOGY
+        </h2>
+        <p class="text-xs text-gray-400">(AUTONOMOUS)</p>
+    </div>
+
+    <nav class="flex justify-center space-x-8 py-4 bg-black/40 sticky top-0 backdrop-blur-md z-50">
+        <a href="#" class="nav-link px-2 pb-1 text-sm font-semibold uppercase">Home</a>
+        <a href="#" class="nav-link px-2 pb-1 text-sm font-semibold uppercase text-blue-500 border-b-2 border-blue-500">Events</a>
+        <a href="#" class="nav-link px-2 pb-1 text-sm font-semibold uppercase">About</a>
+    </nav>
+
+    <div class="text-center mt-12 mb-16">
+        <h3 class="text-gray-400 tracking-[0.5em] uppercase text-sm mb-2">Mechanical Engineering</h3>
+        <h1 class="text-6xl font-black tracking-tighter italic">
+            SANKALP <span class="text-blue-500 text-shadow-glow">2K26</span>
+        </h1>
+        <p class="mt-4 text-gray-500 font-bold uppercase tracking-widest text-xs">25 & 26 FEB</p>
+    </div>
+
+    <div class="container mx-auto px-6 max-w-6xl pb-20">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <div class="event-card p-4 flex flex-col items-center">
+                <div class="w-full h-64 bg-zinc-800 rounded-lg mb-4 overflow-hidden border border-zinc-700">
+                    <div class="h-full w-full flex items-center justify-center bg-gradient-to-br from-blue-900/20 to-black text-4xl">📄</div>
+                </div>
+                <h3 class="text-sm font-bold uppercase tracking-widest text-center">Paper Pursuit</h3>
+            </div>
+
+            <div class="event-card p-4 flex flex-col items-center">
+                <div class="w-full h-64 bg-zinc-800 rounded-lg mb-4 overflow-hidden border border-zinc-700">
+                    <div class="h-full w-full flex items-center justify-center bg-gradient-to-br from-blue-900/20 to-black text-4xl">💡</div>
+                </div>
+                <h3 class="text-sm font-bold uppercase tracking-widest text-center">Idea Hackathon</h3>
+            </div>
+
+            <div class="event-card p-4 flex flex-col items-center">
+                <div class="w-full h-64 bg-zinc-800 rounded-lg mb-4 overflow-hidden border border-zinc-700">
+                    <div class="h-full w-full flex items-center justify-center bg-gradient-to-br from-blue-900/20 to-black text-4xl">📐</div>
+                </div>
+                <h3 class="text-sm font-bold uppercase tracking-widest text-center">Cad-a-thon</h3>
+            </div>
+
+            <div class="event-card p-4 flex flex-col items-center">
+                <div class="w-full h-64 bg-zinc-800 rounded-lg mb-4 overflow-hidden border border-zinc-700">
+                    <div class="h-full w-full flex items-center justify-center bg-gradient-to-br from-blue-900/20 to-black text-4xl">⚙️</div>
+                </div>
+                <h3 class="text-sm font-bold uppercase tracking-widest text-center">Mecha Hunt</h3>
+            </div>
+
+            <div class="event-card p-4 flex flex-col items-center">
+                <div class="w-full h-64 bg-zinc-800 rounded-lg mb-4 overflow-hidden border border-zinc-700">
+                    <div class="h-full w-full flex items-center justify-center bg-gradient-to-br from-blue-900/20 to-black text-4xl">♻️</div>
+                </div>
+                <h3 class="text-sm font-bold uppercase tracking-widest text-center">Waste to Value</h3>
+            </div>
+
+            <div class="event-card p-4 flex flex-col items-center">
+                <div class="w-full h-64 bg-zinc-800 rounded-lg mb-4 overflow-hidden border border-zinc-700">
+                    <div class="h-full w-full flex items-center justify-center bg-gradient-to-br from-blue-900/20 to-black text-4xl">❓</div>
+                </div>
+                <h3 class="text-sm font-bold uppercase tracking-widest text-center">Technical Quiz</h3>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="text-center py-8 border-t border-zinc-800 bg-black/20">
+        <p class="text-gray-500 text-[10px] tracking-widest uppercase">
+            © SANKALP 2K26 • Department of Mechanical Engineering<br>
+            RGMCET, Nandyal
+        </p>
+    </footer>
+
+</body>
+</html>
